@@ -3,7 +3,7 @@
 
 package:
   name: r-strex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f42a7c40916eb4ed6d4adc80ba58b2cd4159ca4114865a73b449524ce29908a6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
